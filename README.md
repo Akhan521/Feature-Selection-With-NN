@@ -13,7 +13,7 @@ You can run the algorithm on datasets of varying sizes, including:
 - `small-test-dataset.txt` - A synthetic dataset for quick validation
 - `large-test-dataset.txt` - A high-dimensional dataset to test scalability
 
-## File Structure 📁
+## File Structure
 
 - `main.py`: Main file for running the program and selecting algorithms.
 - `Classifier.py`: Contains the 1-NN classifier logic using Euclidean distance.
